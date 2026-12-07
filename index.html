@@ -2,8 +2,10 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>MY SPACE — личная и бизнес-система управления</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#4E5B31">
 <!-- Подключение Supabase JS v2 -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
@@ -503,6 +505,22 @@ body.theme-dark .hero-mini-box {background:#2b4032}
 .theme-choice {padding:14px;border:2px solid var(--line);background:var(--almond-card);color:var(--espresso);border-radius:15px;text-align:left;font-weight:700}
 .theme-choice.selected {border-color:var(--matcha-deep);box-shadow:0 0 0 2px var(--matcha-soft)}
 .theme-dots {display:flex;gap:5px;margin-bottom:12px}.theme-dots i{display:block;width:22px;height:22px;border-radius:100%;border:1px solid #9995}
+/* MY SPACE 2 — new pages retain the selected colour theme */
+.ms-muted{font-size:12px;color:var(--muted)}.ms-pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}.ms-strike,.ms-complete .ms-task-title{text-decoration:line-through;opacity:.6}.ms-check-label{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600}.ms-week-grid{display:grid;grid-template-columns:repeat(7,minmax(126px,1fr));gap:9px;overflow:auto;padding:2px 1px 8px}.ms-day{min-width:0;background:var(--almond-card);border:1px solid var(--line);border-radius:15px;display:flex;flex-direction:column;padding:11px;min-height:245px}.ms-day.ms-today{border:2px solid var(--matcha);padding:10px}.ms-day-head{display:grid;gap:2px}.ms-day-head>span{font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:700}.ms-day-head>strong{font:600 26px 'Playfair Display',Georgia,serif;color:var(--matcha-deep)}.ms-day-head>small{font-size:10px;color:var(--muted)}.ms-load{height:5px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0}.ms-load i{display:block;height:100%;border-radius:6px}.ms-day-tasks{flex:1;min-height:64px}.ms-week-task{display:flex;gap:6px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line)}.ms-week-task .check{width:16px;height:16px;margin-top:3px}.ms-week-task .check:checked::after{font-size:10px;line-height:12px}.ms-task-title,.ms-name-link{border:0;background:transparent;color:var(--espresso);font-weight:700;text-align:left;padding:0;overflow-wrap:anywhere;min-width:0;font-size:12px}.ms-task-title:hover,.ms-name-link:hover{text-decoration:underline}.ms-day>.btn{margin-top:10px;justify-content:center;padding:7px 4px;font-size:11px}.ms-growth-grid,.ms-vision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;align-items:start}.ms-goal,.ms-wish{padding:0;overflow:hidden}.ms-goal-body{padding:20px}.ms-goal h3,.ms-wish h3,.ms-profile-inner h3,.ms-vision-intro h3{font:600 22px 'Playfair Display',Georgia,serif;color:var(--matcha-deep);margin:8px 0}.ms-photo{width:100%;height:190px;object-fit:cover;display:block}.ms-wish .ms-photo{height:245px}.ms-wish-placeholder{height:120px;display:grid;place-items:center;background:var(--matcha-soft);font-size:52px;color:var(--matcha-deep)}.ms-wish-done{border:2px solid var(--matcha)}.ms-metric{display:flex;gap:8px;margin:14px 0;flex-wrap:wrap}.ms-metric>div{flex:1;min-width:85px;background:var(--almond-card);padding:10px;border-radius:10px;border:1px solid var(--line);overflow-wrap:anywhere}.ms-metric small,.ms-profile-stats small{display:block;font-size:11px;color:var(--muted)}.ms-metric b{display:block;font-size:14px;color:var(--matcha-deep)}.ms-progress-label{display:flex;justify-content:space-between;margin:15px 0 6px;color:var(--matcha-deep)}.ms-steps{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}.ms-step{display:flex;gap:8px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}.ms-step>div{flex:1;min-width:0;overflow-wrap:anywhere}.ms-step small{display:block;color:var(--muted)}.ms-step .btn{padding:5px 8px}.ms-preview{display:block;max-width:100%;max-height:150px;object-fit:contain;border-radius:12px;margin-bottom:8px}.ms-vision-intro{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:18px}.ms-vision-intro>div{flex:1;min-width:180px}.ms-profile-card{padding:0;overflow:hidden;max-width:900px}.ms-cover{height:170px;display:flex;align-items:flex-start;justify-content:flex-end;padding:20px;background:linear-gradient(135deg,#4e5b31,#9ea77c);color:white}.ms-cover span{font-size:10px;letter-spacing:2px}.ms-cover-rose{background:linear-gradient(135deg,#875064,#d3a6b4)}.ms-cover-blue{background:linear-gradient(135deg,#355675,#9ebed5)}.ms-cover-sand{background:linear-gradient(135deg,#826244,#d6b897)}.ms-cover-dark{background:linear-gradient(135deg,#171f1b,#53675a)}.ms-profile-inner{padding:0 24px 24px}.ms-profile-top{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-top:-44px;position:relative;margin-bottom:12px}.ms-avatar{width:92px;height:92px;object-fit:cover;border-radius:50%;border:4px solid var(--almond-pure);flex:none;background:var(--matcha-soft)}.ms-avatar-letter{display:grid;place-items:center;font:600 36px 'Playfair Display',Georgia,serif;color:var(--matcha-deep)}.ms-profile-inner h2{font:600 30px 'Playfair Display',Georgia,serif;color:var(--matcha-deep);margin:0 0 7px;overflow-wrap:anywhere}.ms-profile-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin:14px 0}.ms-profile-stats>div{background:var(--almond-card);padding:12px;border:1px solid var(--line);border-radius:12px}.ms-profile-stats b{display:block;font:600 24px 'Playfair Display',Georgia,serif;color:var(--matcha-deep)}.ms-feed-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,270px);gap:16px;align-items:start}.ms-post{margin-bottom:14px}.ms-post-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}.ms-post-head>div:not(.ms-avatar){flex:1;min-width:0}.ms-post-head .ms-avatar,.ms-person .ms-avatar{width:43px;height:43px;border-width:1px;font-size:20px}.ms-post-head small{display:block;color:var(--muted);font-size:11px}.ms-name-link{font-size:14px}.ms-post-photo{display:block;width:100%;max-height:450px;object-fit:contain;background:var(--almond-card);border-radius:14px}.ms-person{display:flex;align-items:center;gap:9px;width:100%;border:0;background:transparent;color:var(--espresso);padding:8px 0;text-align:left;overflow-wrap:anywhere}.ms-person span{min-width:0}.ms-person:hover{text-decoration:underline}.ms-post-head .btn{flex:none}.ms-feed-layout aside{position:static}.auth-card{max-height:95vh;overflow-y:auto}.ms-auth-extra{margin-bottom:14px;text-align:left}.ms-auth-extra[hidden]{display:none}.ms-tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}.ms-tabs .btn[aria-pressed=true]{background:var(--matcha-deep);color:var(--almond-pure)}
+@media(max-width:780px){.ms-week-grid{grid-template-columns:repeat(7,minmax(148px,1fr))}.ms-feed-layout{grid-template-columns:1fr}.ms-cover{height:140px}.ms-profile-inner{padding:0 16px 20px}.ms-profile-top .btn{font-size:11px}.ms-goal-body{padding:16px}.ms-week{padding:14px}.ms-vision-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}}
+
+
+.ms-feed-layout{max-width:1100px;grid-template-columns:minmax(0,1fr) minmax(190px,250px)}.ms-compose{margin-bottom:22px}.ms-compose fieldset{border:0;padding:0;margin:0;min-width:0}.ms-compose textarea{resize:vertical;min-height:100px}.ms-compose-controls{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-top:12px}.ms-compose-controls>select{width:auto;max-width:180px}.ms-compose-controls>.btn{margin-left:auto}.ms-attach{flex:1;min-width:90px}.ms-attach summary{cursor:pointer;padding:10px;color:var(--matcha-deep);font-weight:700}.ms-attach[open]{flex-basis:100%;order:3}.ms-feed-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 14px}.ms-feed-title h3{font:600 22px 'Playfair Display',Georgia,serif;margin:0;color:var(--matcha-deep)}.ms-post{padding:22px}.ms-post .ms-pre{font-size:14px}.ms-compose fieldset:disabled{opacity:.65}.ms-feed-side{position:sticky!important;top:18px}.ms-post-photo{margin-top:12px}.ms-compose #feed-message:empty{display:none}
+@media(max-width:780px){.ms-feed-layout{grid-template-columns:1fr}.ms-feed-side{position:static!important}.ms-compose,.ms-post{padding:16px}.ms-compose-controls>.btn{margin-left:0}.ms-compose-controls>select{max-width:100%}}
+/* MY SPACE 2.2: navigation and mobile-first controls */
+.ms-bottom-nav,.ms-mobile-days{display:none}.ms-top-account{width:36px;height:36px;border:1px solid var(--line);border-radius:12px;color:var(--matcha-deep);background:var(--almond-pure);font-size:20px;display:grid;place-items:center}.ms-top-account:hover{background:var(--matcha-soft)}
+.ms-cover{position:relative;height:220px;isolation:isolate;overflow:hidden}.ms-cover-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}.ms-cover span{position:relative;background:#19201977;padding:5px 9px;border-radius:8px}.ms-cover-edit{position:absolute;top:12px;left:12px;border:0;border-radius:10px;padding:9px 12px;background:#fff;color:#36402b;font-weight:700}.ms-avatar-wrap{position:relative;flex:none}.ms-avatar-edit{position:absolute;bottom:2px;right:0;width:32px;height:32px;display:grid;place-items:center;border:2px solid var(--almond-pure);border-radius:50%;background:var(--matcha-deep);color:white;font-size:17px}.ms-avatar-wrap .ms-avatar{width:104px;height:104px}.ms-edit-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ms-edit-photos>div{background:var(--almond-card);border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}.ms-edit-photos h3{font-size:14px;margin:0 0 10px}.ms-edit-photos .field{max-width:100%;padding:8px}.ms-edit-photos .ms-preview{width:100%;height:110px;object-fit:contain}.ms-settings-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:16px;align-items:start;max-width:1100px}.ms-settings-nav{padding:8px}.ms-settings-nav button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:transparent;border:0;border-radius:10px;padding:12px;color:var(--espresso);font-weight:700}.ms-settings-nav button.selected{background:var(--matcha-soft);color:var(--matcha-deep)}.ms-setting-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}.ms-setting-row:last-child{border:0}.ms-setting-row>div:first-child{flex:1;min-width:135px}.ms-setting-row p{margin:4px 0 0;color:var(--muted);font-size:12px}.ms-setting-row .field{max-width:220px}.ms-setting-content [hidden]{display:none!important}.ms-compact .task,.ms-compact .list-row{padding:9px 11px;margin-bottom:6px}.ms-compact .card{padding:16px}.ms-compact .ms-profile-card,.ms-compact .ms-goal,.ms-compact .ms-wish{padding:0}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--matcha);outline-offset:3px}.ms-setting-content .card{margin-bottom:14px}.ms-top-account{flex:none}.ms-account-danger{color:#a34753}.ms-settings-nav .ms-set-icon{font-size:17px;width:20px;flex:none}.ms-week-task .ms-task-title{line-height:1.45}.ms-setting-content{min-width:0}.ms-profile-top .actions{justify-content:flex-end}.ms-profile-top .actions .btn{justify-content:center}
+@media(max-width:780px){
+ body.ms-signed-in .ms-bottom-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;z-index:14;bottom:0;left:0;right:0;background:var(--almond-pure);border-top:1px solid var(--line);padding:6px 5px calc(7px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 20px #0000000b}.ms-bottom-nav button{min-width:0;min-height:49px;border:0;background:transparent;color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:12px;padding:4px 1px}.ms-bottom-nav button span{font-size:22px;line-height:1}.ms-bottom-nav button small{font-size:10px;font-weight:700;white-space:nowrap}.ms-bottom-nav button.active{color:var(--matcha-deep);background:var(--matcha-soft)}
+ main{padding:12px 13px calc(95px + env(safe-area-inset-bottom,0px));}.mobilebar{position:sticky;top:0;z-index:12;background:var(--almond);padding:10px 0;margin:0 0 8px}.menu-btn{min-height:44px}.topline{margin-bottom:14px;gap:6px}.topline .crumb{display:none}.topline-right{width:100%;justify-content:flex-start;gap:6px}.topline-right .today-pill{order:-1;font-size:11px;padding:6px 9px}.sync-status{margin-left:auto;font-size:10px;padding:5px 8px}.ms-top-account{display:none}.page-heading{font-size:28px;line-height:1.16}.page-desc{font-size:13px;margin-bottom:16px}.hero{padding:22px 18px;border-radius:20px;gap:18px}.hero h2{font-size:30px}.hero p{margin-bottom:15px}.hero-panel{padding:14px}.card{padding:16px;border-radius:16px}.ms-profile-card,.ms-goal,.ms-wish{padding:0}.stats{gap:8px;margin-bottom:14px}.stat-card{padding:13px 12px}.stat-label{font-size:10px}.stat-value{font-size:24px}.btn,.tab-btn,.subtle-link,.delete,.close{min-height:44px}.delete{min-width:38px}.field,select.field,textarea.field{font-size:16px;min-height:44px}.toolbar{gap:8px;margin-bottom:12px}.toolbar>.filter{flex:1;max-width:none;min-width:125px;width:auto}.toolbar>.btn{flex:1 0 100%;justify-content:center}.task,.list-row,.crm-card{padding:12px;gap:9px}.task-name,.list-row-title{font-size:14px}.task-meta{gap:4px}.task .check,.ms-week-task .check,.ms-step .check{width:23px;height:23px;flex:none}.ms-week-task .check:checked::after{font-size:14px;line-height:19px}.ms-week-grid{display:block;overflow:visible;padding:0}.ms-day:not(.ms-day-selected){display:none}.ms-day{min-height:0;padding:13px}.ms-day.ms-today{padding:12px}.ms-day-head{grid-template-columns:auto 1fr;align-items:center;column-gap:9px}.ms-day-head>small,.ms-day-head>.ms-load{grid-column:1/-1}.ms-day-head>span{font-size:13px}.ms-day-head>strong{font-size:23px}.ms-day-tasks{min-height:35px}.ms-week-task{gap:10px;padding:12px 0;align-items:center}.ms-task-title{font-size:15px;flex:1;min-height:30px}.ms-day>.btn{font-size:13px}.ms-mobile-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:0 0 12px}.ms-mobile-days button{min-width:0;padding:7px 1px;display:grid;justify-items:center;gap:4px;border:1px solid var(--line);border-radius:10px;background:var(--almond-card);color:var(--espresso)}.ms-mobile-days button.selected{border:2px solid var(--matcha-deep);padding:6px 0;background:var(--matcha-soft)}.ms-mobile-days small{font-size:10px;color:var(--muted);font-weight:700}.ms-mobile-days b{font-size:17px}.ms-mobile-days i{font-size:10px;font-style:normal;padding:1px 6px;border-radius:8px;background:#dbe6c6;color:#344620}.ms-mobile-days i.medium{background:#f3dfc4;color:#72511e}.ms-mobile-days i.busy{background:#f5d0d9;color:#873749}.ms-week .card-head{gap:8px}.ms-week .card-head .actions{width:100%;justify-content:space-between}.ms-week .card-head .actions .btn{flex:1;justify-content:center}.ms-cover{height:170px}.ms-cover-edit{font-size:12px;min-height:40px}.ms-avatar-wrap .ms-avatar{width:86px;height:86px}.ms-profile-top{margin-top:-38px;align-items:flex-end;gap:8px}.ms-profile-top .actions{gap:5px;flex-wrap:wrap}.ms-profile-top .actions .btn{font-size:11px;padding:7px 9px}.ms-profile-inner h2{font-size:26px}.ms-profile-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ms-settings-layout{grid-template-columns:minmax(0,1fr);gap:10px}.ms-settings-nav{display:flex;overflow-x:auto;gap:5px;padding:6px;scrollbar-width:thin}.ms-settings-nav button{width:auto;flex:none;white-space:nowrap;padding:9px 11px;min-height:44px;font-size:12px}.ms-settings-nav .ms-set-icon{display:none}.ms-setting-row .field{max-width:none;width:100%}.ms-edit-photos{grid-template-columns:1fr}.modal-back{padding:0;align-items:flex-end}.modal{width:100%;max-height:calc(100dvh - 20px);border-radius:22px 22px 0 0;padding:18px 16px calc(22px + env(safe-area-inset-bottom,0px));overscroll-behavior:contain}.modal-head{position:sticky;top:-18px;background:var(--almond-pure);z-index:2;padding:10px 0;margin-bottom:12px}.modal-head h2{font-size:22px}.modal .form-grid{grid-template-columns:1fr}.modal .form-grid .full{grid-column:auto}.modal input[type=file]{font-size:13px}.habit-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.day-dot{width:100%;height:46px;border-radius:12px}.ms-feed-layout{grid-template-columns:1fr}.ms-feed-side{display:none}.ms-compose-controls>select{width:100%;max-width:none}.ms-compose-controls>.btn{flex:1;justify-content:center}.ms-compose-controls .ms-attach{flex:0 1 auto}.ms-feed-title h3{font-size:20px}.ms-post-head .ms-avatar{width:42px;height:42px}.ms-goal-body{padding:16px}.ms-growth-grid,.ms-vision-grid{gap:12px}.ms-profile-inner{padding:0 15px 20px}.ms-compact .card{padding:12px}.ms-compact .ms-goal,.ms-compact .ms-wish,.ms-compact .ms-profile-card{padding:0}.auth-card{padding:24px 18px}.auth-card .field{font-size:16px}.sidebar{padding-bottom:calc(25px + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -522,6 +540,7 @@ body.theme-dark .hero-mini-box {background:#2b4032}
         <label class="field-label">Пароль</label>
         <input class="field" type="password" id="auth-password" placeholder="••••••••" required>
       </div>
+      <div class="ms-auth-extra" id="ms-registration" hidden><label class="field-label" for="ms-register-name">Имя или псевдоним</label><input class="field" id="ms-register-name" maxlength="60" autocomplete="nickname" placeholder="Как к тебе обращаться?"><label class="field-label" for="ms-register-gender" style="margin-top:12px">Пол / сообщество</label><select class="field" id="ms-register-gender"><option value="">Выбери</option><option value="female">Женский</option><option value="male">Мужской</option></select><small class="ms-muted">Лента и публичные профили разделены по выбранному сообществу.</small><button type="button" class="subtle-link" id="ms-cancel-register" style="margin-top:8px">Вернуться ко входу</button></div>
       <button type="submit" class="btn btn-matcha" style="width: 100%; justify-content: center;">Войти в пространство</button>
       <div style="display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:16px">
         <button type="button" class="subtle-link" id="auth-register">Регистрация</button>
@@ -533,6 +552,7 @@ body.theme-dark .hero-mini-box {background:#2b4032}
 </div>
 
 <div class="mobile-overlay" id="overlay"></div>
+<nav class="ms-bottom-nav" aria-label="Основная навигация"><button type="button" data-page="home"><span aria-hidden="true">⌂</span><small>Главная</small></button><button type="button" data-page="planner"><span aria-hidden="true">▦</span><small>Планы</small></button><button type="button" data-page="goals"><span aria-hidden="true">◎</span><small>Цели</small></button><button type="button" data-page="feed"><span aria-hidden="true">▤</span><small>Лента</small></button><button type="button" data-page="profile"><span aria-hidden="true">♙</span><small>Профиль</small></button></nav>
 <div class="app">
   <aside class="sidebar" id="sidebar">
     <div class="brand">
@@ -547,13 +567,18 @@ body.theme-dark .hero-mini-box {background:#2b4032}
       <button class="nav active" data-page="home"><span class="ico">⌂</span>Главная</button>
       <button class="nav" data-page="planner"><span class="ico">▦</span>Планер и задачи</button>
       <button class="nav" data-page="calendar"><span class="ico">▣</span>Календарь</button>
-      <button class="nav" data-page="goals"><span class="ico">◎</span>Цели</button>
+      <button class="nav" data-page="goals"><span class="ico">◎</span>Цели и прогресс</button>
+      <button class="nav" data-page="vision"><span class="ico">✧</span>Карта желаний</button>
       <button class="nav" data-page="habits"><span class="ico">↻</span>Привычки</button>
       <button class="nav" data-page="notes"><span class="ico">✎</span>Заметки и идеи</button>
       <button class="nav" data-page="content"><span class="ico">▤</span>Контент</button>
       <button class="nav" data-page="reflection"><span class="ico">♡</span>Рефлексия</button>
     </div>
 
+    <div class="nav-group"><div class="nav-label">GROWTH CLUB</div>
+      <button class="nav" data-page="profile"><span class="ico">♙</span>Мой профиль</button>
+      <button class="nav" data-page="feed"><span class="ico">◈</span>Лента новостей</button>
+    </div>
     <div class="nav-group">
       <div class="nav-label">Мои направления</div>
       <div id="business-nav-items"></div>
@@ -594,7 +619,7 @@ body.theme-dark .hero-mini-box {background:#2b4032}
 
     <div class="topline">
       <div class="crumb" id="crumb">YOUR PERSONAL SPACE</div>
-      <div class="topline-right">
+      <div class="topline-right"><button class="ms-top-account" data-go="profile" aria-label="Мой профиль">♙</button><button class="ms-top-account" data-go="settings" aria-label="Настройки">⚙</button>
         <div id="syncStatus" class="sync-status">✓ Сохранено в облаке</div>
         <div class="today-pill" id="today"></div>
       </div>
@@ -622,6 +647,7 @@ const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_mH74XH2dKeJ0ct4hCVwzjw_0CrET6Xn
 const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 
 let currentUser = null;
+let workspaceReady = false;
 let saveTimeout = null;
 
 const $ = s => document.querySelector(s);
@@ -672,6 +698,7 @@ function applyPreferences() {
  document.body.classList.remove(...THEMES.map(t=>'theme-'+t[0]));
  const chosen = THEMES.some(t=>t[0]===db.settings.theme) ? db.settings.theme : 'matcha';
  document.body.classList.add('theme-'+chosen);
+ document.body.classList.toggle('ms-compact',db.settings.density==='compact');
  renderBusinessNav();
  if(typeof CONTENT_CHANNELS !== 'undefined') CONTENT_CHANNELS = Array.isArray(db.settings.contentChannels) ? db.settings.contentChannels.map(x=>[...x]) : DEFAULT_CONTENT_CHANNELS.map(x=>[...x]);
  selectedContentChannel=CONTENT_CHANNELS[0]?.[0]||'';
@@ -681,17 +708,17 @@ function renderBusinessNav() {
  if (!wrap) return;
  wrap.innerHTML = businesses.map(b=>`<button class="nav" data-page="${esc(b.id)}"><span class="ico">${esc(b.icon||'◇')}</span>${esc(b.name)}</button>`).join('');
 }
-function settingsPage() {
+function legacySettingsPage() {
  const theme = db.settings.theme||'matcha';
  return pageHeader('PERSONAL SETTINGS','Настройки','Настрой MY SPACE под себя. Эти изменения не затрагивают аккаунты других людей.')+`
- <div class="card" style="margin-bottom:16px"><div class="card-head"><h3>Цветовая тема</h3></div>
+ <div class="card" data-setting-panel="appearance" style="margin-bottom:16px"><div class="card-head"><h3>Цветовая тема</h3></div>
  <div class="theme-grid">${THEMES.map(t=>`<button class="theme-choice ${theme===t[0]?'selected':''}" data-theme="${t[0]}"><span class="theme-dots">${t[2].map(c=>`<i style="background:${c}"></i>`).join('')}</span>${t[1]}</button>`).join('')}</div></div>
- <div class="card" style="margin-bottom:16px"><div class="card-head"><h3>Мои направления</h3><button class="btn btn-sm" data-add-business>＋ Добавить</button></div>
+ <div class="card" data-setting-panel="workspace" style="margin-bottom:16px"><div class="card-head"><h3>Мои направления</h3><button class="btn btn-sm" data-add-business>＋ Добавить</button></div>
  <p class="page-desc">Можно создавать и переименовывать направления. Переименование обновляет связанные записи, удаление направления не удаляет задачи.</p>
  ${businesses.map(b=>`<div class="list-row"><span style="font-size:21px">${esc(b.icon||'◇')}</span><div class="list-row-main"><strong>${esc(b.name)}</strong><div class="list-row-meta">${esc(b.desc||'')}</div></div><button class="btn btn-light btn-sm" data-edit-business="${esc(b.id)}">✎</button><button class="delete" data-remove-business="${esc(b.id)}" title="Убрать направление">×</button></div>`).join('')||empty('Направлений пока нет.')}</div>
- <div class="card" style="margin-bottom:16px"><div class="card-head"><h3>Каналы контента</h3><button class="btn btn-sm" data-add-channel>＋ Добавить</button></div>
+ <div class="card" data-setting-panel="workspace" style="margin-bottom:16px"><div class="card-head"><h3>Каналы контента</h3><button class="btn btn-sm" data-add-channel>＋ Добавить</button></div>
  ${CONTENT_CHANNELS.map(x=>`<div class="list-row"><div class="list-row-main"><strong>${esc(x[1])}</strong></div><button class="btn btn-light btn-sm" data-edit-channel="${esc(x[0])}">✎</button><button class="delete" data-remove-channel="${esc(x[0])}">×</button></div>`).join('')||empty('Каналов пока нет.')}</div>
- <div class="card"><div class="card-head"><h3>Аккаунт</h3></div><p>Вы вошли как <b>${esc(currentUser?.email||'')}</b></p><button class="btn btn-light" data-password-reset>Отправить письмо для смены пароля</button><p id="settings-message" style="margin-top:12px"></p></div>`;
+ <div class="card" data-setting-panel="account"><div class="card-head"><h3>Аккаунт</h3></div><p>Вы вошли как <b>${esc(currentUser?.email||'')}</b></p><div class="actions"><button class="btn btn-light" data-password-reset>Сбросить пароль по почте</button><button class="btn btn-light" data-ms22="email">Изменить email</button><button class="btn btn-light" data-ms22="password">Изменить пароль</button><button class="btn btn-light" data-ms22="logout-all">Выйти со всех устройств</button></div><p id="settings-message" style="margin-top:12px"></p></div>`;
 }
 function editBusinessModal(id=null) {
  const b = businesses.find(x=>x.id===id);
@@ -735,6 +762,7 @@ const defaultDB = {
   notes: [],
   finance: [],
   goals: [],
+  vision: [],
   habits: [],
   clients: [],
   projects: [],
@@ -756,15 +784,16 @@ async function checkAuth() {
   const { data: { session } } = await supabaseClient.auth.getSession();
   if (session && session.user) {
     currentUser = session.user;
-    $('#auth-screen').style.display = 'none';
+    $('#auth-screen').style.display = 'none';document.body.classList.add('ms-signed-in');
     await loadUserData();
   } else {
-    $('#auth-screen').style.display = 'flex';
+    $('#auth-screen').style.display = 'flex';document.body.classList.remove('ms-signed-in');
   }
 }
 
 async function handleLogin(e) {
   e.preventDefault();
+  if(!$('#ms-registration').hidden){await registerAccount();return;}
   const email = $('#auth-email').value.trim();
   const password = $('#auth-password').value;
   const errBox = $('#auth-error');
@@ -776,7 +805,7 @@ async function handleLogin(e) {
     errBox.style.display = 'block';
   } else if (data.session) {
     currentUser = data.session.user;
-    $('#auth-screen').style.display = 'none';
+    $('#auth-screen').style.display = 'none';document.body.classList.add('ms-signed-in');
     await loadUserData();
   }
 }
@@ -785,22 +814,27 @@ async function handleLogout() {
   if(saveTimeout){clearTimeout(saveTimeout);saveTimeout=null;await saveToCloudImmediate();}
   await supabaseClient.auth.signOut();
   currentUser = null;
+  workspaceReady=false;resetSocial();closeModal();$('#ms-cancel-register').click();$('#auth-password').value='';
   db = JSON.parse(JSON.stringify(defaultDB));
   applyPreferences();
   page='home'; taskBizFilter=''; taskStatusFilter=''; crmBizFilter=''; crmStatusFilter=''; crmPaymentFilter='';
   $('#content').innerHTML='';
-  $('#auth-screen').style.display = 'flex';
+  $('#auth-screen').style.display = 'flex';document.body.classList.remove('ms-signed-in');
 }
 
 async function registerAccount(){
+ const fields=$('#ms-registration');
+ if(fields.hidden){fields.hidden=false;$('#auth-register').hidden=true;$('#auth-register').textContent='Создать аккаунт';$('#auth-form button[type=submit]').textContent='Создать аккаунт';$('#auth-info').textContent='Заполни данные и нажми «Создать аккаунт».';return;}
+ const msName=$('#ms-register-name').value.trim(),msGender=$('#ms-register-gender').value;
+ if(!msName||!['female','male'].includes(msGender)){ $('#auth-error').textContent='Укажи имя и пол.';$('#auth-error').style.display='block';return;}
  const email=$('#auth-email').value.trim(),password=$('#auth-password').value;
  const err=$('#auth-error'),info=$('#auth-info');err.style.display='none';info.textContent='';
  if(!email||!password){err.textContent='Введите email и пароль';err.style.display='block';return;}
  if(password.length<8){err.textContent='Пароль должен содержать не менее 8 символов';err.style.display='block';return;}
- const {data,error}=await supabaseClient.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}});
+ const {data,error}=await supabaseClient.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname,data:{ms_gender:msGender,ms_name:msName}}});
  if(error){err.textContent='Не удалось зарегистрироваться: '+error.message;err.style.display='block';return;}
- if(data.session){currentUser=data.user;$('#auth-screen').style.display='none';await loadUserData();}
- else info.textContent='Аккаунт создан. Проверь почту и подтверди email, затем войди.';
+ if(data.session){currentUser=data.user;$('#auth-screen').style.display='none';document.body.classList.add('ms-signed-in');await loadUserData();}
+ else {$('#ms-cancel-register').click();info.textContent='Аккаунт создан. Проверь почту и подтверди email, затем войди.';}
 }
 async function sendPasswordReset(email,output){
  if(!email){output.textContent='Сначала укажи email';return;}
@@ -810,6 +844,9 @@ async function sendPasswordReset(email,output){
 
 // Загрузка и сохранение данных с Supabase
 async function loadUserData() {
+  workspaceReady=false;resetSocial();
+  db=JSON.parse(JSON.stringify(defaultDB));
+  $('#content').innerHTML='';
   updateSyncStatus('syncing', '🔄 Загрузка...');
   try {
     const { data, error } = await supabaseClient
@@ -826,19 +863,25 @@ async function loadUserData() {
       throw error; // Never overwrite user data when loading failed.
     }
     if (data && data.data && Object.keys(data.data).length > 0) {
-      db = mergeDB(defaultDB, data.data);
+      db = mergeDB(JSON.parse(JSON.stringify(defaultDB)), data.data);
     } else {
       // A new account starts empty. Never import another account's local data.
       db = JSON.parse(JSON.stringify(defaultDB));
       db.settings.businesses = []; // New accounts do not inherit LYMI.
       db.settings.contentChannels = []; // No LYMI content categories for new accounts.
     }
+    workspaceReady=true;
+    plannerView=db.settings.defaultPlannerView==='list'?'list':'week';
+    page=['home','planner','goals','feed','profile'].includes(db.settings.startPage)?db.settings.startPage:'home';
     applyPreferences();
     updateSyncStatus('saved', '✓ Сохранено в облаке');
     render();
+    ensureSocialProfile();
+    if(['profile','feed'].includes(page))loadSocial();
   } catch (err) {
     console.error(err);
     updateSyncStatus('error', '⚠️ Ошибка сети');
+    $('#content').innerHTML='<div class="notice">Не удалось загрузить личные данные. Обнови страницу. Сохранение отключено, чтобы не затереть записи.</div>';
   }
 }
 
@@ -875,6 +918,7 @@ function mergeDB(def, raw) {
 }
 
 function save() {
+  if(!workspaceReady||!currentUser)return;
   // Only cloud is authoritative: no shared browser-wide data cache.
   
   updateSyncStatus('syncing', '🔄 Синхронизация...');
@@ -886,7 +930,8 @@ function save() {
 }
 
 async function saveToCloudImmediate() {
-  if (!currentUser) return;
+  if (!currentUser||!workspaceReady) return;
+  const savingId=currentUser.id;
   try {
     const { error } = await supabaseClient
       .from('workspace_data')
@@ -901,6 +946,7 @@ async function saveToCloudImmediate() {
       updateSyncStatus('error', '⚠️ Ошибка сохранения');
     } else {
       updateSyncStatus('saved', '✓ Сохранено в облаке');
+      if(currentUser?.id===savingId)refreshPublicStats();
     }
   } catch(err) {
     console.error(err);
@@ -951,14 +997,18 @@ function openModal(title, body) {
 }
 function closeModal() {
   $('#modal').classList.remove('show');
+  $('#modalBody').innerHTML='';
 }
 
 function go(p) {
+  const changed=page!==p;
   page = p;
+  if(changed)window.scrollTo({top:0,behavior:"instant"});
   $$('.nav').forEach(n => n.classList.toggle('active', n.dataset.page === p));
   $('#sidebar').classList.remove('open');
   $('#overlay').classList.remove('show');
   render();
+  if(['profile','feed'].includes(p))loadSocial();
 }
 
 function card(title, body, action = '') {
@@ -1014,7 +1064,7 @@ function taskForm(biz = 'Личное', existing = null) {
         <input class="field" id="f-name" value="${esc(existing?.name || '')}" placeholder="Например: Подготовить макет приглашения" required></div>
       <div><label class="field-label">Направление</label><select class="field" id="f-biz">
         <option ${(!existing?.biz && biz === 'Личное') || existing?.biz === 'Личное' ? 'selected' : ''}>Личное</option>
-        ${businesses.map(b => `<option value="${b.name}" ${(existing?.biz || biz) === b.name ? 'selected' : ''}>${b.name}</option>`).join('')}
+        ${businesses.map(b => `<option value="${esc(b.name)}" ${(existing?.biz || biz) === b.name ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}
       </select></div>
       <div><label class="field-label">Приоритет</label><select class="field" id="f-priority">
         ${['Средний','Высокий','Низкий'].map(v => `<option ${(existing?.priority || 'Средний') === v ? 'selected' : ''}>${v}</option>`).join('')}
@@ -1164,7 +1214,7 @@ function addGoalOrProject(kind) {
         <label class="field-label">Направление</label>
         <select class="field" id="gp-biz">
           <option>Личное</option>
-          ${businesses.map(b => `<option>${b.name}</option>`).join('')}
+          ${businesses.map(b => `<option>${esc(b.name)}</option>`).join('')}
         </select>
       </div>
       <div>
@@ -1255,7 +1305,7 @@ function addClientModal(editId = null) {
       <div>
         <label class="field-label">Направление</label>
         <select class="field" id="crm-biz">
-          ${businesses.map(b => `<option value="${b.name}" ${existing?.biz === b.name ? 'selected' : ''}>${b.name}</option>`).join('')}
+          ${businesses.map(b => `<option value="${esc(b.name)}" ${existing?.biz === b.name ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}
           <option value="Личное" ${existing?.biz === 'Личное' ? 'selected' : ''}>Личное</option>
         </select>
       </div>
@@ -1463,7 +1513,7 @@ function addFinance() {
       <div>
         <label class="field-label">Направление</label>
         <select class="field" id="money-biz">
-          ${businesses.map(b => `<option value="${b.name}">${b.name}</option>`).join('')}
+          ${businesses.map(b => `<option value="${esc(b.name)}">${esc(b.name)}</option>`).join('')}
           <option value="Личное">Личное</option>
         </select>
       </div>
@@ -1611,7 +1661,7 @@ function businessPage(b) {
     return sum + (f.type === 'Доход' ? val : -val);
   }, 0);
 
-  return pageHeader('BUSINESS SPACE', b.name, b.desc) + `
+  return pageHeader('BUSINESS SPACE', esc(b.name), esc(b.desc)) + `
     <div class="grid stats">
       ${stat('Всего задач', tasks.length, 'Задачи направления', '')}
       ${stat('Выполнено', completed, 'Завершённые шаги', 'accent-strawberry')}
@@ -1651,6 +1701,7 @@ function businessPage(b) {
 
 function render() {
   refreshToday();
+  if(!workspaceReady){$('#content').innerHTML='<div class="notice">Данные ещё не загружены. Обнови страницу при ошибке подключения.</div>';return;}
   const all = db.tasks;
   const activeTasks = all.filter(t => !isArchivedTask(t, TODAY));
   const open = all.filter(t => !t.done);
@@ -1731,14 +1782,22 @@ function render() {
       <div style="height:18px"></div>
       ${card('Мои направления', businesses.map(b => `
         <div class="business-tile">
-          <div class="biz-icon">${b.icon}</div>
+          <div class="biz-icon">${esc(b.icon)}</div>
           <div style="flex:1;min-width:0">
-            <div class="biz-name">${b.name}</div>
-            <div class="biz-desc">${b.desc}</div>
+            <div class="biz-name">${esc(b.name)}</div>
+            <div class="biz-desc">${esc(b.desc)}</div>
           </div>
           <button class="subtle-link" data-go="${b.id}">Открыть ↗</button>
         </div>`).join(''))}
     `;
+  } else if (page === 'vision') {
+    html=visionPage();
+  } else if (page === 'profile') {
+    html=profilePage();
+  } else if (page === 'feed') {
+    html=feedPage();
+  } else if (page === 'goals') {
+    html=goalsV2();
   } else if (page === 'settings') {
     html = settingsPage();
   } else if (businesses.some(b => b.id === page)) {
@@ -1750,6 +1809,7 @@ function render() {
       page === 'planner' ? 'Собери все дела в одном месте.' : 'Все задачи по датам.'
     );
     if (page === 'planner') {
+      html += `<div class="ms-tabs"><button class="btn btn-light btn-sm" data-ms="planner-view" data-mid="list" aria-pressed="${plannerView==='list'}">Список</button><button class="btn btn-light btn-sm" data-ms="planner-view" data-mid="week" aria-pressed="${plannerView==='week'}">Неделя</button></div>`;
       html += `
         <div class="toolbar">
           <button class="btn" data-action="add-task">＋ Добавить задачу</button>
@@ -1765,14 +1825,17 @@ function render() {
             <option value="done" ${taskStatusFilter==='done'?'selected':''}>Выполнено</option>
           </select>
         </div>
-        ${card('Список задач', `<div id="task-list">${taskRows(activeTasks.filter(t => (!taskBizFilter || t.biz === taskBizFilter) && (!taskStatusFilter || (taskStatusFilter==='waiting' ? (!t.done && t.status==='Ожидает') : taskStatusFilter==='done' ? t.done : (!t.done && t.status!=='Ожидает')))))}</div>`, `<span class="tag strawberry">${open.length} в работе</span>`)}
+        ${plannerView==='week'?weekBoard():card('Список задач', `<div id="task-list">${taskRows(activeTasks.filter(t => (!taskBizFilter || t.biz === taskBizFilter) && (!taskStatusFilter || (taskStatusFilter==='waiting' ? (!t.done && t.status==='Ожидает') : taskStatusFilter==='done' ? t.done : (!t.done && t.status!=='Ожидает')))))}</div>`, `<span class="tag strawberry">${open.length} в работе</span>`)}
       `;
     } else {
+      html+=`<div class="ms-tabs"><button class="btn btn-light btn-sm" data-ms="calendar-view" data-mid="week" aria-pressed="${calendarView==='week'}">Неделя</button><button class="btn btn-light btn-sm" data-ms="calendar-view" data-mid="list" aria-pressed="${calendarView==='list'}">Все даты</button></div>`;
+      if(calendarView==='week'){html+=weekBoard();}else{
       const groups = {};
       [...activeTasks].sort((a, b) => (a.date || '').localeCompare(b.date || '')).forEach(t => (groups[t.date || 'Без даты'] ??= []).push(t));
       html += Object.keys(groups).length
         ? Object.entries(groups).map(([d, arr]) => `${card(d === 'Без даты' ? d : dateFmt(d), taskRows(arr))}<div style="height:14px"></div>`).join('')
         : card('Ваш календарь', empty('Добавьте задачи с датой.'));
+      }
     }
   } else if (page === 'habits') {
     const days7 = getLast7Days();
@@ -1872,7 +1935,7 @@ function render() {
         <button class="btn" data-action="add-crm">＋ Новый клиент</button>
         <select class="field filter" id="crm-biz-filter">
           <option value="">Все направления</option>
-          ${businesses.map(b => `<option value="${b.name}" ${crmBizFilter === b.name ? 'selected' : ''}>${b.name}</option>`).join('')}
+          ${businesses.map(b => `<option value="${esc(b.name)}" ${crmBizFilter === b.name ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}
           <option value="Личное" ${crmBizFilter === 'Личное' ? 'selected' : ''}>Личное</option>
         </select>
         <select class="field filter" id="crm-status-filter">
@@ -1916,7 +1979,7 @@ function render() {
           </div>`;
       }).join('') : empty('Клиентов нет.'))}
     `;
-  } else if (page === 'goals' || page === 'projects') {
+  } else if (page === 'projects') {
     const cfg = {
       goals: ['Цели', 'Большие ориентиры.', '＋ Новая цель'],
       projects: ['Проекты', 'Инициативы и запуски.', '＋ Новый проект']
@@ -2010,7 +2073,7 @@ function render() {
         <button class="btn" data-action="add-finance">＋ Добавить операцию</button>
         <select class="field filter" id="fin-biz-filter">
           <option value="">Все направления</option>
-          ${businesses.map(b => `<option value="${b.name}" ${financeBizFilter === b.name ? 'selected' : ''}>${b.name}</option>`).join('')}
+          ${businesses.map(b => `<option value="${esc(b.name)}" ${financeBizFilter === b.name ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}
           <option value="Личное" ${financeBizFilter === 'Личное' ? 'selected' : ''}>Личное</option>
         </select>
       </div>
@@ -2059,10 +2122,13 @@ function render() {
   }
 
   $('#content').innerHTML = html;
+  updateNavigation();
+  if(page==='feed')bindFeedComposer();
 }
 
 // Обработчики интерфейса
 document.addEventListener('click', e => {
+  if(!workspaceReady)return;
   const themeBtn=e.target.closest('[data-theme]');
   if(themeBtn){db.settings.theme=themeBtn.dataset.theme;save();applyPreferences();render();return;}
   if(e.target.closest('[data-add-business]')){editBusinessModal();return;}
@@ -2171,6 +2237,7 @@ document.addEventListener('click', e => {
 });
 
 document.addEventListener('change', e => {
+  if(!workspaceReady)return;
   if(e.target.id==='task-filter'){taskBizFilter=e.target.value;render();return;}
   if(e.target.id==='status-filter'){taskStatusFilter=e.target.value;render();return;}
   if (e.target.matches('[data-content-toggle]')) {
@@ -2253,15 +2320,104 @@ refreshToday();
 function checkDayChange() {
   if (TODAY !== localDate()) {
     refreshToday();
-    if (currentUser && $('#content').innerHTML) render();
+    if (currentUser && $('#content').innerHTML && !['profile','feed'].includes(page)) render();
   }
 }
 setInterval(checkDayChange, 15000);
 window.addEventListener('focus', checkDayChange);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) checkDayChange(); });
 
+// MY SPACE 2 — planning, growth and community
+let weekOffset=0, plannerView='week', calendarView='week', mobileDay=null, settingsTab='profile';
+let socialProfile=null, socialPosts=[], socialPeople=[], socialBusy=false, socialError='', feedError='', socialRequest=0, socialLoaded=false, feedLoaded=false;
+const GROWTH_CATEGORIES=['Работа и бизнес','Финансы','Обучение','Здоровье и спорт','Внешность и стиль','Хобби','Отношения','Путешествия','Дом','Личное развитие','Другое'];
+const COVER_STYLES=['matcha','rose','blue','sand','dark'];
+const msId=()=>Date.now()*1000+Math.floor(Math.random()*1000);
+const msFind=(key,id)=>(db[key]||[]).find(x=>String(x.id)===String(id));
+const msButton=(action,label,id='')=>`<button type="button" class="btn btn-light btn-sm" data-ms="${action}" data-mid="${esc(id)}">${label}</button>`;
+const safePhoto=v=>typeof v==='string'&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(v)?v:'';
+const photoMarkup=(v,cls='ms-photo')=>safePhoto(v)?`<img class="${cls}" src="${esc(v)}" alt="" loading="lazy">`:'';
+function msDate(d){return localDate(d);}
+function weekDates(offset=0){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7+offset*7);return Array.from({length:7},(_,i)=>{const a=new Date(d);a.setDate(a.getDate()+i);return a;});}
+function weekBoard(){
+ const dates=weekDates(weekOffset), rows=db.tasks.filter(t=>page!=='planner'||((!taskBizFilter||t.biz===taskBizFilter)&&(!taskStatusFilter||(taskStatusFilter==='done'?t.done:taskStatusFilter==='waiting'?!t.done&&t.status==='Ожидает':!t.done&&t.status!=='Ожидает'))));
+ const steps=(db.goals||[]).flatMap(g=>(g.steps||[]).filter(st=>st.date&& (page!=='planner'||((!taskBizFilter||g.biz===taskBizFilter)&&(!taskStatusFilter||(taskStatusFilter==='done'?st.done:taskStatusFilter==='waiting'?false:!st.done))))).map(st=>({...st,goal:g})));
+ const counts=dates.map(d=>rows.filter(t=>t.date===msDate(d)&&!t.done).length+steps.filter(st=>st.date===msDate(d)&&!st.done).length);
+ const selected=dates.some(d=>msDate(d)===mobileDay)?mobileDay:dates.some(d=>msDate(d)===TODAY)?TODAY:msDate(dates[0]);
+ const total=dates.reduce((s,d)=>s+rows.filter(t=>t.date===msDate(d)).length+steps.filter(st=>st.date===msDate(d)).length,0);
+ return `<section class="card ms-week"><div class="card-head"><div><h3>${dateFmt(msDate(dates[0]))} — ${dates[6].toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})}</h3><div class="list-row-meta">${total} дел · ${counts.reduce((a,b)=>a+b,0)} осталось</div></div><div class="actions">${msButton('week-prev','←')}${msButton('week-now','Сегодня')}${msButton('week-next','→')}</div></div><div class="ms-mobile-days" aria-label="Выбрать день недели">${dates.map((d,i)=>`<button type="button" data-ms="week-day" data-mid="${msDate(d)}" class="${selected===msDate(d)?'selected':''}" aria-pressed="${selected===msDate(d)}"><small>${['Пн','Вт','Ср','Чт','Пт','Сб','Вс'][i]}</small><b>${d.getDate()}</b><i class="${counts[i]>=5?'busy':counts[i]>=3?'medium':'light'}">${counts[i]}</i></button>`).join('')}</div><div class="ms-week-grid">${dates.map((d,i)=>{const iso=msDate(d), arr=rows.filter(t=>t.date===iso).sort((a,b)=>Number(a.done)-Number(b.done)||Number(b.priority==='Высокий')-Number(a.priority==='Высокий'));const daySteps=steps.filter(st=>st.date===iso);return `<article class="ms-day ${iso===TODAY?'ms-today':''} ${iso===selected?'ms-day-selected':''}"><div class="ms-day-head"><span>${['ПН','ВТ','СР','ЧТ','ПТ','СБ','ВС'][i]}</span><strong>${d.getDate()}</strong><small>${arr.length+daySteps.length} дел · ${counts[i]} открыто</small><div class="ms-load"><i style="width:${Math.min(100,counts[i]/5*100)}%;background:${counts[i]>=5?'#B65B68':counts[i]>=3?'#C99A62':'var(--matcha)'}"></i></div></div><div class="ms-day-tasks">${arr.map(t=>`<div class="ms-week-task ${t.done?'ms-complete':''}"><input type="checkbox" class="check" aria-label="Выполнено" data-toggle-task="${esc(t.id)}" ${t.done?'checked':''}><button class="ms-task-title" data-edit-task="${esc(t.id)}">${esc(t.name)}${t.priority==='Высокий'?' <span title="Высокий приоритет">✦</span>':''}</button></div>`).join('')}${daySteps.map(st=>`<div class="ms-week-task ${st.done?'ms-complete':''}"><input class="check" type="checkbox" data-ms-step="${esc(st.goal.id)}:${esc(st.id)}" ${st.done?'checked':''} aria-label="Отметить шаг цели"><button class="ms-task-title" data-ms="step-edit" data-mid="${esc(st.goal.id)}:${esc(st.id)}">${esc(st.name)}<small style="display:block;font-weight:400;color:var(--muted)">◎ ${esc(st.goal.name)}</small></button></div>`).join('')}${!arr.length&&!daySteps.length?'<small class="ms-muted">Свободно</small>':''}</div>${msButton('week-add','＋ Задача',iso)}</article>`;}).join('')}</div><p class="ms-muted" style="margin:12px 0 0">Нагрузка по числу открытых задач и шагов целей: 0–2 лёгкая, 3–4 средняя, 5+ высокая. Завершённые задачи остаются видимыми в своей неделе.</p></section>${rows.some(t=>!t.date&&!t.done)?`<div class="card" style="margin-top:16px"><div class="card-head"><h3>Без даты</h3></div>${taskRows(rows.filter(t=>!t.date&&!t.done))}</div>`:''}`;
+}
+function goalMode(g){return ['numeric','steps','manual'].includes(g.mode)?g.mode:'manual';}
+function goalProgress(g){const mode=goalMode(g);let v=0;if(mode==='numeric'){const a=Number(g.start),b=Number(g.target),c=Number(g.current);v=b!==a?(c-a)/(b-a)*100:0;}else if(mode==='steps'){const steps=g.steps||[];v=steps.length?steps.filter(s=>s.done).length/steps.length*100:0;}else v=g.percent??(g.done?100:0);return Math.max(0,Math.min(100,Math.floor(Number(v)||0)));}
+function goalSync(g){g.done=goalProgress(g)===100;}
+function goalCard(g){const p=goalProgress(g),steps=g.steps||[],mode=goalMode(g);return `<article class="card ms-goal">${photoMarkup(g.photo)}<div class="ms-goal-body"><div class="card-head"><span class="tag">${esc(g.category||g.biz||'Личное')}</span><span class="tag ${p===100?'':'strawberry'}">${p===100?'✓ Достигнуто':'В процессе'}</span></div><h3>${esc(g.name)}</h3>${g.description?`<p class="ms-pre">${esc(g.description)}</p>`:''}<div class="ms-muted">${g.deadline?'До '+esc(dateFmt(g.deadline)):esc(g.extra||'Без срока')} ${g.biz?' · '+esc(g.biz):''}</div>${mode==='numeric'?`<div class="ms-metric"><div><small>Точка А</small><b>${esc(g.start)} ${esc(g.unit||'')}</b></div><div><small>Сейчас</small><b>${esc(g.current)} ${esc(g.unit||'')}</b></div><div><small>Точка Б</small><b>${esc(g.target)} ${esc(g.unit||'')}</b></div></div>`:g.fromText||g.toText?`<div class="ms-metric"><div><small>Точка А</small><b>${esc(g.fromText||'—')}</b></div><div><small>Точка Б</small><b>${esc(g.toText||'—')}</b></div></div>`:''}<div class="ms-progress-label"><strong>Прогресс</strong><b>${p}%</b></div><div class="progress"><span style="width:${p}%"></span></div><div class="actions" style="margin-top:12px">${mode!=='steps'?msButton('goal-update','Обновить прогресс',g.id):''}${msButton('goal-edit','✎ Редактировать',g.id)}<button class="delete" data-delete="goals" data-id="${esc(g.id)}" aria-label="Удалить">×</button></div><div class="ms-steps"><div class="card-head"><strong>План действий · ${steps.filter(s=>s.done).length}/${steps.length}</strong>${msButton('step-add','＋ Шаг',g.id)}</div>${steps.map(s=>`<div class="ms-step"><input class="check" type="checkbox" data-ms-step="${esc(g.id)}:${esc(s.id)}" ${s.done?'checked':''} aria-label="Выполнить шаг"><div><b class="${s.done?'ms-strike':''}">${esc(s.name)}</b>${s.date?`<small>${esc(dateFmt(s.date))}</small>`:''}</div>${msButton('step-edit','✎',`${g.id}:${s.id}`)}${msButton('step-del','×',`${g.id}:${s.id}`)}</div>`).join('')||'<small class="ms-muted">Добавь конкретные действия, которые приблизят тебя к цели.</small>'}</div></div></article>`;}
+function goalsV2(){const goals=db.goals||[];return pageHeader('GROWTH STUDIO','Мои цели','От точки А до точки Б — преврати мечты в конкретные действия.')+`<div class="grid stats">${stat('Всего целей',goals.length,'Мой путь')}${stat('В процессе',goals.filter(g=>goalProgress(g)<100).length,'Шаг за шагом','accent-lightblue')}${stat('Достигнуто',goals.filter(g=>goalProgress(g)===100).length,'Мои результаты','accent-strawberry')}${stat('Шагов выполнено',goals.reduce((n,g)=>n+(g.steps||[]).filter(s=>s.done).length,0),'Действия','accent-coffee')}</div><div class="toolbar"><button class="btn" data-ms="goal-add">＋ Новая цель</button><button class="btn btn-light" data-go="vision">Карта желаний →</button></div><div class="ms-growth-grid">${goals.map(goalCard).join('')||empty('Создай первую цель и добавь шаги к ней.')}</div>`;}
+function categoryOptions(selected){return [...new Set([...GROWTH_CATEGORIES,...(selected?[selected]:[])])].map(c=>`<option ${c===selected?'selected':''}>${esc(c)}</option>`).join('');}
+function bizOptions(selected){return [...new Set(['Личное',...businesses.map(b=>b.name),...(selected?[selected]:[])])].map(c=>`<option ${c===selected?'selected':''}>${esc(c)}</option>`).join('');}
+const msField=(label,id,value='',type='text',extra='')=>`<label class="field-label" for="${id}">${label}</label><input class="field" id="${id}" type="${type}" value="${esc(value??'')}" ${extra}>`;
+const msArea=(label,id,v='',max=1500)=>`<label class="field-label" for="${id}">${label}</label><textarea class="field" id="${id}" rows="3" maxlength="${max}">${esc(v)}</textarea>`;
+function photoEditor(v){return `<div class="full"><label class="field-label">Фотография (необязательно)</label><div id="ms-photo-preview">${photoMarkup(v,'ms-preview')}</div><input class="field" id="ms-file" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif"><button class="btn btn-light btn-sm" type="button" id="ms-remove-photo" style="margin-top:6px">Убрать фото</button><small class="ms-muted" id="ms-photo-msg"></small></div>`;}
+function bindPhoto(initial,maxSide=900,root=$('#modalBody'),prefix='ms-'){const $=sel=>root.querySelector(sel.replace('#ms-','#'+prefix));let value=safePhoto(initial),pending=Promise.resolve(),version=0;const preview=$('#ms-photo-preview'),input=$('#ms-file'),msg=$('#ms-photo-msg');const redraw=()=>preview.innerHTML=photoMarkup(value,'ms-preview');input.onchange=()=>{const file=input.files[0],v=++version;if(!file)return;pending=(async()=>{try{if(file.size>20*1024*1024)throw Error('Выбери фото до 20 МБ.');msg.textContent='Обработка фото…';const url=URL.createObjectURL(file);try{const im=new Image();im.src=url;await im.decode();let ratio=Math.min(1,maxSide/Math.max(im.width,im.height));const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(im.width*ratio));canvas.height=Math.max(1,Math.round(im.height*ratio));const ctx=canvas.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(im,0,0,canvas.width,canvas.height);let out=canvas.toDataURL('image/jpeg',.72);if(out.length>450000)out=canvas.toDataURL('image/jpeg',.48);if(out.length>450000)throw Error('Фото слишком большое после сжатия.');if(v===version){value=out;redraw();msg.textContent='Фото готово';}}finally{URL.revokeObjectURL(url);}}catch(e){if(v===version)msg.textContent=e.message||'Не удалось открыть фото';}})();};$('#ms-remove-photo').onclick=()=>{version++;value='';input.value='';msg.textContent='';redraw();};return async()=>{await pending;return value;};}
+function goalModal(id){const g=msFind('goals',id),mode=g?goalMode(g):'steps';openModal(g?'Редактировать цель':'Новая цель',`<div class="form-grid"><div class="full">${msField('Название','ms-name',g?.name,'text','maxlength="120"')}</div><div><label class="field-label">Категория</label><select class="field" id="ms-category">${categoryOptions(g?.category)}</select></div><div><label class="field-label">Направление</label><select class="field" id="ms-biz">${bizOptions(g?.biz)}</select></div><div class="full">${msArea('Описание / зачем мне это','ms-desc',g?.description)}</div><div>${msField('Срок','ms-deadline',g?.deadline,'date')}</div><div>${msField('Ориентир / заметка о сроке','ms-extra',g?.extra)}</div><div class="full"><label class="field-label">Как считать прогресс?</label><select class="field" id="ms-mode"><option value="numeric" ${mode==='numeric'?'selected':''}>Число (точка А → точка Б)</option><option value="steps" ${mode==='steps'?'selected':''}>Автоматически по шагам</option><option value="manual" ${mode==='manual'?'selected':''}>Вручную, в процентах</option></select></div><div class="full" id="ms-number-fields"><div class="form-grid"><div>${msField('Точка А','ms-start',g?.start??0,'number','step="any"')}</div><div>${msField('Точка Б','ms-target',g?.target??100,'number','step="any"')}</div><div>${msField('Текущее значение','ms-current',g?.current??g?.start??0,'number','step="any"')}</div><div>${msField('Единица измерения','ms-unit',g?.unit,'text','maxlength="30"')}</div></div></div><div class="full" id="ms-text-fields"><div class="form-grid"><div>${msField('Точка А — где я сейчас','ms-from',g?.fromText,'text','maxlength="140"')}</div><div>${msField('Точка Б — желаемый результат','ms-to',g?.toText,'text','maxlength="140"')}</div></div></div><div class="full" id="ms-percent-field">${msField('Прогресс, %','ms-percent',g?goalProgress(g):0,'number','min="0" max="100" step="1"')}</div>${photoEditor(g?.photo)}</div><button class="btn" style="margin-top:15px" id="ms-save">Сохранить цель</button><p class="ms-muted" id="ms-error"></p>`);const getPhoto=bindPhoto(g?.photo);const showMode=()=>{const m=$('#ms-mode').value;$('#ms-number-fields').hidden=m!=='numeric';$('#ms-text-fields').hidden=m==='numeric';$('#ms-percent-field').hidden=m!=='manual';};$('#ms-mode').onchange=showMode;showMode();$('#ms-save').onclick=async()=>{const name=$('#ms-name').value.trim(),m=$('#ms-mode').value,err=$('#ms-error');if(!name){err.textContent='Укажи название';return;}const a=$('#ms-start').valueAsNumber,b=$('#ms-target').valueAsNumber,c=$('#ms-current').valueAsNumber,percent=$('#ms-percent').valueAsNumber;if(m==='numeric'&&(![a,b,c].every(Number.isFinite)||a===b)){err.textContent='Введи числа; начальное и конечное значения должны различаться.';return;}if(m==='manual'&&(!Number.isFinite(percent)||percent<0||percent>100)){err.textContent='Введи процент от 0 до 100.';return;}const btn=$('#ms-save'),uid=currentUser?.id;const item={...(g||{}),id:g?.id||msId(),name,category:$('#ms-category').value,biz:$('#ms-biz').value,description:$('#ms-desc').value.trim(),deadline:$('#ms-deadline').value,extra:$('#ms-extra').value.trim(),mode:m,start:Number.isFinite(a)?a:0,target:Number.isFinite(b)?b:100,current:Number.isFinite(c)?c:0,unit:$('#ms-unit').value.trim(),fromText:$('#ms-from').value.trim(),toText:$('#ms-to').value.trim(),percent:Number.isFinite(percent)?percent:0,steps:g?.steps||[],date:g?.date||TODAY};btn.disabled=true;item.photo=await getPhoto();if(uid!==currentUser?.id||!btn.isConnected||!$('#modal').classList.contains('show'))return;goalSync(item);if(g)db.goals=db.goals.map(x=>x.id===g.id?item:x);else db.goals.unshift(item);save();closeModal();render();};}
+function updateGoal(id){const g=msFind('goals',id);if(!g)return;const numeric=goalMode(g)==='numeric';openModal('Обновить прогресс',`${msField(numeric?'Текущее значение '+esc(g.unit||''):'Прогресс, %','ms-new-progress',numeric?g.current:goalProgress(g),'number',numeric?'step="any"':'min="0" max="100"')}<button class="btn" id="ms-save" style="margin-top:12px">Обновить</button><p id="ms-error" class="ms-muted"></p>`);$('#ms-save').onclick=()=>{const n=$('#ms-new-progress').valueAsNumber;if(!Number.isFinite(n)||(!numeric&&(n<0||n>100))){$('#ms-error').textContent='Проверь значение';return;}if(numeric)g.current=n;else g.percent=n;goalSync(g);save();closeModal();render();};}
+function stepModal(gid,sid){const g=msFind('goals',gid);if(!g)return;const s=(g.steps||[]).find(x=>String(x.id)===String(sid));openModal(s?'Редактировать шаг':'Новый шаг',`<div class="form-grid"><div class="full">${msField('Что нужно сделать?','ms-step-name',s?.name,'text','maxlength="160"')}</div><div>${msField('Дата (необязательно)','ms-step-date',s?.date,'date')}</div></div><button class="btn" id="ms-save" style="margin-top:15px">Сохранить шаг</button>`);$('#ms-save').onclick=()=>{const name=$('#ms-step-name').value.trim();if(!name){$('#ms-step-name').focus();return;}g.steps=g.steps||[];const item={...(s||{}),id:s?.id||msId(),name,date:$('#ms-step-date').value,done:s?.done||false};if(s)g.steps=g.steps.map(x=>x.id===s.id?item:x);else g.steps.push(item);goalSync(g);save();closeModal();render();};}
+function visionPage(){const arr=db.vision||[],complete=arr.filter(x=>x.done).length;return pageHeader('DREAM BOARD','Карта желаний','Собери визуальный образ жизни, которую хочешь создать.')+`<section class="card ms-vision-intro"><div><h3>Моя карта желаний</h3><p class="ms-muted">${complete} из ${arr.length} желаний исполнено</p><div class="progress"><span style="width:${arr.length?complete/arr.length*100:0}%"></span></div></div><button class="btn" data-ms="wish-add">＋ Добавить желание</button></section><div class="ms-vision-grid">${arr.map(w=>`<article class="card ms-wish ${w.done?'ms-wish-done':''}">${photoMarkup(w.photo)||'<div class="ms-wish-placeholder">✧</div>'}<div class="ms-goal-body"><span class="tag">${esc(w.category||'Личное')}</span><h3>${esc(w.name)}</h3><p class="ms-pre">${esc(w.description||'')}</p>${w.goalId&&msFind('goals',w.goalId)?`<p class="ms-muted">Цель: ${esc(msFind('goals',w.goalId).name)} · ${goalProgress(msFind('goals',w.goalId))}%</p>`:''}<div class="actions"><label class="ms-check-label"><input type="checkbox" class="check" data-ms-wish="${esc(w.id)}" ${w.done?'checked':''}> ${w.done?'Исполнено':'Отметить исполненным'}</label>${msButton('wish-edit','✎',w.id)}<button class="delete" data-delete="vision" data-id="${esc(w.id)}">×</button></div></div></article>`).join('')||empty('Добавь фотографии и описания своих желаний.')}</div>`;}
+function wishModal(id){const w=msFind('vision',id);openModal(w?'Редактировать желание':'Новое желание',`<div class="form-grid"><div class="full">${msField('Желание','ms-name',w?.name,'text','maxlength="120"')}</div><div class="full"><label class="field-label">Сфера жизни</label><select class="field" id="ms-category">${categoryOptions(w?.category)}</select></div><div class="full">${msArea('Описание — как это будет выглядеть','ms-desc',w?.description)}</div><div class="full"><label class="field-label">Связать с целью (необязательно)</label><select class="field" id="ms-link-goal"><option value="">Не связывать</option>${db.goals.map(g=>`<option value="${esc(g.id)}" ${String(w?.goalId)===String(g.id)?'selected':''}>${esc(g.name)}</option>`).join('')}</select></div>${photoEditor(w?.photo)}</div><button class="btn" id="ms-save" style="margin-top:15px">Сохранить желание</button>`);const getPhoto=bindPhoto(w?.photo);$('#ms-save').onclick=async()=>{const name=$('#ms-name').value.trim();if(!name){$('#ms-name').focus();return;}const btn=$('#ms-save'),uid=currentUser?.id;const item={...(w||{}),id:w?.id||msId(),name,category:$('#ms-category').value,description:$('#ms-desc').value.trim(),goalId:$('#ms-link-goal').value,done:w?.done||false};btn.disabled=true;item.photo=await getPhoto();if(uid!==currentUser?.id||!btn.isConnected||!$('#modal').classList.contains('show'))return;db.vision=db.vision||[];if(w)db.vision=db.vision.map(x=>x.id===w.id?item:x);else db.vision.unshift(item);save();closeModal();render();};}
+function profileStats(){return {tasks:db.tasks.filter(t=>t.done).length,goals:db.goals.filter(g=>goalProgress(g)===100).length,steps:db.goals.reduce((n,g)=>n+(g.steps||[]).filter(s=>s.done).length,0),habits:db.habits.reduce((n,h)=>n+(h.logs||[]).length,0),wishes:(db.vision||[]).filter(w=>w.done).length,learning_goals:db.goals.filter(g=>g.category==='Обучение'&&goalProgress(g)<100).length};}
+function genderLabel(g){return g==='female'?'Женское сообщество':g==='male'?'Мужское сообщество':'Сообщество';}
+function profileAvatar(p){return photoMarkup(p?.avatar,'ms-avatar')||`<div class="ms-avatar ms-avatar-letter">${esc((p?.display_name||'M').slice(0,1).toUpperCase())}</div>`;}
+function statTiles(s){return `<div class="ms-profile-stats">${[['goals','Целей достигнуто'],['tasks','Задач выполнено'],['steps','Шагов к целям'],['habits','Отметок привычек'],['wishes','Желаний исполнено'],['learning_goals','Целей обучения в процессе']].map(([k,label])=>`<div><b>${Math.max(0,Number(s?.[k])||0)}</b><small>${label}</small></div>`).join('')}</div>`;}
+function profileCard(p,own=false){return `<section class="card ms-profile-card"><div class="ms-cover ms-cover-${COVER_STYLES.includes(p.cover)?p.cover:'matcha'}">${photoMarkup(p.cover_photo,'ms-cover-photo')}<span>MY SPACE · GROWTH CLUB</span>${own?'<button type="button" class="ms-cover-edit" data-ms="profile-edit" aria-label="Изменить обложку">✎ Обложка</button>':''}</div><div class="ms-profile-inner"><div class="ms-profile-top"><div class="ms-avatar-wrap">${profileAvatar(p)}${own?'<button type="button" class="ms-avatar-edit" data-ms="profile-edit" aria-label="Изменить аватар">✎</button>':''}</div><div class="actions">${own?msButton('profile-edit','✎ Оформить профиль')+'<button class="btn btn-light btn-sm" data-go="settings">⚙ Настройки</button>':''}</div></div><h2>${esc(p.display_name||'Мой профиль')}</h2><span class="tag">${esc(genderLabel(p.gender))}</span> ${own?`<span class="tag strawberry">${p.is_public?'Виден своему сообществу':'Личный профиль'}</span>`:''}<p class="ms-pre" style="margin-top:14px">${esc(p.bio||'')}</p>${p.interests?`<h3>Интересы</h3><p class="ms-pre">${esc(p.interests)}</p>`:''}${p.learning?`<h3>Сейчас изучаю</h3><p class="ms-pre">${esc(p.learning)}</p>`:''}${own&&db.goals.some(g=>g.category==='Обучение'&&goalProgress(g)<100)?`<h3>Мои текущие цели обучения</h3><p class="ms-muted">Названия этих целей видны только тебе.</p>${db.goals.filter(g=>g.category==='Обучение'&&goalProgress(g)<100).map(g=>`<div class="list-row"><div class="list-row-main"><strong>${esc(g.name)}</strong></div><span class="tag">${goalProgress(g)}%</span><button class="subtle-link" data-go="goals">К целям →</button></div>`).join('')}`:''}${own||p.show_stats?`<h3>Мои достижения</h3>${statTiles(own?profileStats():p.stats)}${own&&!p.show_stats?'<p class="ms-muted">Статистика видна только тебе. Включи её публикацию в настройках профиля, если захочешь.</p>':''}`:''}</div></section>`;}
+function profilePlaceholder(){const meta=currentUser?.user_metadata||{};return {id:currentUser?.id,display_name:meta.ms_name||'Мой профиль',gender:['female','male'].includes(meta.ms_gender)?meta.ms_gender:'',cover:'matcha',is_public:false,show_stats:false};}
+function socialNotice(message){return `<div class="notice" role="status">${esc(message)} <button class="subtle-link" data-ms="social-refresh">Повторить</button></div>`;}
+function profilePage(){const heading=pageHeader('MY IDENTITY','Мой профиль','Расскажи о себе, своих интересах и пути развития.');const p=socialProfile||profilePlaceholder();return heading+profileCard(p,true)+ (socialBusy&&!socialLoaded?'<p class="ms-muted" role="status">Загружаем сохранённый профиль…</p>':socialError?socialNotice(socialError):!socialProfile?'<div class="notice">Нажми «Оформить профиль», чтобы добавить имя, фото, интересы и выбрать своё сообщество.</div>':'')+`<div class="notice">Личные задачи, финансы и заметки остаются закрытыми. Видимость профиля и счётчиков достижений выбираешь ты.</div>`;}
+function postCard(post){const p=post.author||{};return `<article class="card ms-post"><div class="ms-post-head">${profileAvatar(p)}<div><button class="ms-name-link" data-ms="person-view" data-mid="${esc(post.author_id)}">${esc(p.display_name||'Участник')}</button><small>${esc(new Date(post.created_at).toLocaleString('ru-RU'))} · ${esc(post.kind)}</small></div>${post.author_id===currentUser?.id?msButton('post-del','Удалить',post.id):''}</div><p class="ms-pre">${esc(post.body)}</p>${photoMarkup(post.photo,'ms-post-photo')}</article>`;}
+function feedComposer(){const enabled=!!socialProfile?.is_public;return `<section class="card ms-compose"><div class="ms-post-head">${profileAvatar(socialProfile||profilePlaceholder())}<div><b>${esc(socialProfile?.display_name||'Моя публикация')}</b><small>Поделись тем, что важно для тебя</small></div></div><form id="feed-compose"><fieldset ${enabled?'':'disabled'}><textarea class="field" id="feed-body" rows="3" maxlength="2000" placeholder="Что нового? Расскажи о своих успехах, идеях или поделись советом…" aria-label="Текст публикации"></textarea><div class="ms-compose-controls"><select class="field" id="feed-kind" aria-label="Тема публикации">${['Успех','Совет','Вдохновение','Интересы','Обучение','Другое'].map(v=>`<option>${v}</option>`).join('')}</select><details class="ms-attach"><summary>＋ Фото</summary>${photoEditor('').replaceAll('id="ms-', 'id="feed-')}</details><button class="btn" type="submit" id="feed-publish">Опубликовать</button></div><p class="ms-muted" id="feed-message" role="status"></p></fieldset></form>${enabled?'':`<p class="ms-muted">Для публикаций и просмотра участников нужно ${socialProfile?'открыть свой профиль для сообщества':'оформить профиль и выбрать сообщество'}.</p><button class="btn btn-light btn-sm" data-go="profile">Перейти к профилю →</button>`}</section>`;}
+function feedPage(){const heading=pageHeader('GROWTH CLUB','Лента новостей','Делись успехами, интересами, советами и вдохновением.');return heading+`<div class="ms-feed-layout"><div>${feedComposer()}<div class="ms-feed-title"><h3>Последние публикации</h3>${msButton('social-refresh','↻ Обновить')}</div>${socialError?socialNotice(socialError):feedError?socialNotice(feedError):socialBusy&&!feedLoaded?empty('Загружаем публикации…'):!socialProfile?.is_public?empty('Лента откроется после настройки видимости профиля.'):socialPosts.map(postCard).join('')||empty('Пока нет публикаций. Поделись первой!')}</div><aside class="card ms-feed-side"><div class="card-head"><h3>Моё сообщество</h3></div><span class="tag">${genderLabel(socialProfile?.gender)}</span><p class="ms-muted" style="margin-top:12px">Публикации и профили доступны только участникам твоего сообщества.</p><button class="btn btn-light btn-sm" data-go="profile">Мой профиль →</button></aside></div>`;}
+function bindFeedComposer(){const form=$('#feed-compose');if(!form||!socialProfile?.is_public)return;const getPhoto=bindPhoto('',900,form,'feed-');form.onsubmit=async e=>{e.preventDefault();const uid=currentUser?.id,body=form.querySelector('#feed-body').value.trim(),kind=form.querySelector('#feed-kind').value,btn=form.querySelector('#feed-publish'),msg=form.querySelector('#feed-message');if(!body){msg.textContent='Напиши текст публикации';return;}btn.disabled=true;msg.textContent='Публикуем…';try{const photo=await getPhoto();if(uid!==currentUser?.id||!form.isConnected)return;const {error}=await supabaseClient.from('ms_posts').insert({author_id:uid,body,kind,photo});if(error)throw error;if(uid!==currentUser?.id)return;await loadSocial();}catch(err){if(form.isConnected){msg.textContent='Не удалось опубликовать: '+(err.message||'Ошибка подключения');btn.disabled=false;}}};}
+async function loadSocial(){const uid=currentUser?.id;if(!uid)return;const ticket=++socialRequest, wantFeed=page==='feed';const valid=()=>uid===currentUser?.id&&ticket===socialRequest;socialBusy=true;socialLoaded=false;feedLoaded=false;socialError='';feedError='';if(['profile','feed'].includes(page))render();try{let result=await supabaseClient.from('ms_profiles').select('*').eq('id',uid).maybeSingle();if(result.error)throw result.error;if(!valid())return;if(!result.data){await ensureSocialProfile();if(!valid())return;result=await supabaseClient.from('ms_profiles').select('*').eq('id',uid).maybeSingle();if(result.error)throw result.error;}if(!valid())return;socialProfile=result.data;socialLoaded=true;socialPosts=[];if(wantFeed&&socialProfile?.is_public){try{const posts=await supabaseClient.from('ms_posts').select('id,author_id,kind,body,photo,created_at').order('created_at',{ascending:false}).limit(50);if(posts.error)throw posts.error;if(!valid())return;const rows=posts.data||[],ids=[...new Set(rows.map(p=>p.author_id))];let authors=[];if(ids.length){const people=await supabaseClient.from('ms_profiles').select('id,display_name,avatar').in('id',ids);if(people.error)throw people.error;authors=people.data||[];}if(!valid())return;const map=new Map(authors.map(p=>[p.id,p]));socialPosts=rows.map(p=>({...p,author:map.get(p.author_id)})).filter(p=>p.author);}catch(e){if(valid())feedError='Не удалось загрузить публикации: '+(e.message||'Ошибка подключения');}}feedLoaded=true;}catch(e){if(!valid())return;socialError='Не удалось загрузить профиль. Если SQL для MY SPACE 2 ещё не выполнен, добавь его в Supabase SQL Editor. Ошибка: '+(e.message||'Ошибка подключения');}finally{if(valid()){socialBusy=false;if(['profile','feed'].includes(page))render();}}}
+function resetSocial(){socialRequest++;socialProfile=null;socialPosts=[];socialPeople=[];socialBusy=false;socialError='';feedError='';socialLoaded=false;feedLoaded=false;weekOffset=0;plannerView='week';calendarView='week';mobileDay=null;settingsTab='profile';}
+async function refreshPublicStats(){const uid=currentUser?.id;if(!uid)return;try{const {error}=await supabaseClient.rpc('ms_refresh_my_stats');if(error&&error.code!=='PGRST202'&&error.code!=='42883')console.warn('Profile counters:',error.message);}catch(e){console.warn('Profile counters:',e);}}
+function profileModal(){if(socialBusy&&!socialLoaded){alert('Профиль ещё загружается. Попробуй снова после загрузки.');return;}if(socialError&&!socialLoaded){alert('Сначала восстанови подключение к профилю: '+socialError);return;}const p=socialProfile||profilePlaceholder(),known=p?.gender||(['female','male'].includes(currentUser?.user_metadata?.ms_gender)?currentUser.user_metadata.ms_gender:'');openModal(socialProfile?'Оформить профиль':'Создать профиль',`<div class="form-grid"><div class="full">${msField('Имя или псевдоним','ms-name',socialProfile?.display_name||currentUser?.user_metadata?.ms_name||'','text','maxlength="60"')}</div><div class="full"><label class="field-label">Сообщество</label><select class="field" id="ms-gender" ${known?'disabled':''}><option value="">Выбери при регистрации</option><option value="female" ${known==='female'?'selected':''}>Женское</option><option value="male" ${known==='male'?'selected':''}>Мужское</option></select><small class="ms-muted">Выбор сохраняется при создании профиля. Пол указывается самостоятельно и не проверяется.</small></div><div class="full">${msArea('О себе','ms-bio',p?.bio,600)}</div><div class="full">${msArea('Мои интересы','ms-interests',p?.interests,300)}</div><div class="full">${msArea('Что сейчас изучаю','ms-learning',p?.learning,300)}</div><div class="full"><label class="field-label">Цвет обложки</label><select class="field" id="ms-cover">${COVER_STYLES.map((c,i)=>`<option value="${c}" ${p?.cover===c?'selected':''}>${['Матча','Розовый','Голубой','Песочный','Тёмный'][i]}</option>`).join('')}</select></div><div class="full ms-edit-photos"><div><h3>Аватар</h3>${photoEditor(p?.avatar).replace('Фотография (необязательно)','Фото профиля')}</div><div><h3>Шапка профиля</h3>${photoEditor(p?.cover_photo).replaceAll('id="ms-','id="cover-').replace('Фотография (необязательно)','Фотография обложки')}</div></div><div class="full"><label class="ms-check-label"><input class="check" type="checkbox" id="ms-public" ${p?.is_public?'checked':''}> Сделать профиль видимым и открыть доступ к ленте новостей</label><label class="ms-check-label" style="margin-top:8px"><input class="check" type="checkbox" id="ms-stats" ${p?.show_stats?'checked':''}> Показывать общие счётчики достижений</label><p class="ms-muted">Публикуются имя, фото, описание, интересы и обучение. Сами задачи и цели остаются приватными.</p></div></div><button class="btn" id="ms-save">Сохранить профиль</button><p id="ms-error" class="ms-muted"></p>`);const getPhoto=bindPhoto(p?.avatar,400),getCover=bindPhoto(p?.cover_photo,1200,$('#modalBody'),'cover-');$('#ms-save').onclick=async()=>{const name=$('#ms-name').value.trim(),gender=$('#ms-gender').value,err=$('#ms-error'),btn=$('#ms-save'),uid=currentUser?.id;if(!name||!gender){err.textContent='Укажи имя и сообщество';return;}const row={id:uid,gender,display_name:name,bio:$('#ms-bio').value.trim(),interests:$('#ms-interests').value.trim(),learning:$('#ms-learning').value.trim(),cover:$('#ms-cover').value,is_public:$('#ms-public').checked,show_stats:$('#ms-stats').checked&&$('#ms-public').checked};btn.disabled=true;row.avatar=await getPhoto();const cover=await getCover();if(cover||Object.hasOwn(p,'cover_photo'))row.cover_photo=cover;if(uid!==currentUser?.id||!btn.isConnected||!$('#modal').classList.contains('show'))return;try{const {error}=await supabaseClient.from('ms_profiles').upsert(row,{onConflict:'id'});if(error)throw error;if(uid!==currentUser?.id)return;await refreshPublicStats();if(uid!==currentUser?.id)return;socialProfile={...socialProfile,...row};closeModal();await loadSocial();}catch(e){err.textContent=(e.message||'Не удалось сохранить профиль')+(String(e.message||'').includes('cover_photo')?' — выполни SQL-обновление MY SPACE 2.2.':'');btn.disabled=false;}};}
+async function personView(id){const uid=currentUser?.id;try{const {data,error}=await supabaseClient.from('ms_profiles').select('*').eq('id',id).single();if(error)throw error;if(uid!==currentUser?.id||page!=='feed')return;openModal('Профиль участника',profileCard(data,data.id===uid));}catch(e){alert('Профиль недоступен.');}}
+function postModal(){if(!socialProfile?.is_public)return;openModal('Новая публикация',`<div class="form-grid"><div class="full"><label class="field-label">Тема</label><select class="field" id="ms-kind">${['Успех','Совет','Вдохновение','Интересы','Обучение','Другое'].map(v=>`<option>${v}</option>`).join('')}</select></div><div class="full">${msArea('Текст публикации','ms-body','',2000)}</div>${photoEditor('')}</div><button class="btn" id="ms-save" style="margin-top:15px">Опубликовать</button><p class="ms-muted" id="ms-error"></p>`);const getPhoto=bindPhoto('');$('#ms-save').onclick=async()=>{const body=$('#ms-body').value.trim(),kind=$('#ms-kind').value,err=$('#ms-error'),btn=$('#ms-save'),uid=currentUser?.id;if(!body){err.textContent='Напиши текст публикации';return;}btn.disabled=true;const photo=await getPhoto();if(uid!==currentUser?.id||!btn.isConnected||!$('#modal').classList.contains('show'))return;try{const {error}=await supabaseClient.from('ms_posts').insert({author_id:uid,body,kind,photo});if(error)throw error;if(uid!==currentUser?.id)return;closeModal();await loadSocial();}catch(e){err.textContent=e.message||'Не удалось опубликовать';btn.disabled=false;}};}
+async function deletePost(id){if(!confirm('Удалить публикацию?'))return;const uid=currentUser?.id;const {error}=await supabaseClient.from('ms_posts').delete().eq('id',id).eq('author_id',uid);if(error){alert(error.message);return;}if(uid===currentUser?.id)await loadSocial();}
+document.addEventListener('click',e=>{if(!workspaceReady)return;const b=e.target.closest('[data-ms]');if(!b)return;const a=b.dataset.ms,id=b.dataset.mid;switch(a){case 'week-prev':weekOffset--;mobileDay=null;render();break;case 'week-next':weekOffset++;mobileDay=null;render();break;case 'week-now':weekOffset=0;mobileDay=TODAY;render();break;case 'week-day':mobileDay=id;render();break;case 'week-add':addTask((page==='planner'&&taskBizFilter)||'Личное');$('#f-date').value=id;break;case 'planner-view':plannerView=id;render();break;case 'calendar-view':calendarView=id;render();break;case 'goal-add':goalModal();break;case 'goal-edit':goalModal(id);break;case 'goal-update':updateGoal(id);break;case 'step-add':stepModal(id);break;case 'step-edit':stepModal(...id.split(':'));break;case 'step-del':{const [gid,sid]=id.split(':'),g=msFind('goals',gid);if(g){g.steps=(g.steps||[]).filter(s=>String(s.id)!==sid);goalSync(g);save();render();}break;}case 'wish-add':wishModal();break;case 'wish-edit':wishModal(id);break;case 'profile-edit':profileModal();break;case 'social-refresh':loadSocial();break;case 'person-view':personView(id);break;case 'post-add':postModal();break;case 'post-del':deletePost(id);break;}});
+document.addEventListener('change',e=>{if(!workspaceReady)return;if(e.target.matches('[data-ms-step]')){const [gid,sid]=e.target.dataset.msStep.split(':'),g=msFind('goals',gid),s=g?.steps?.find(x=>String(x.id)===sid);if(s){s.done=e.target.checked;goalSync(g);save();render();}}if(e.target.matches('[data-ms-wish]')){const w=msFind('vision',e.target.dataset.msWish);if(w){w.done=e.target.checked;save();render();}}});
+
+async function ensureSocialProfile(){const uid=currentUser?.id,meta=currentUser?.user_metadata||{};if(!uid)return;try{if(['female','male'].includes(meta.ms_gender)&&typeof meta.ms_name==='string'&&meta.ms_name.trim()){const {error}=await supabaseClient.from('ms_profiles').upsert({id:uid,gender:meta.ms_gender,display_name:meta.ms_name.trim().slice(0,60)},{onConflict:'id',ignoreDuplicates:true});if(error)return;}if(uid===currentUser?.id)await refreshPublicStats();}catch(e){console.warn('Social setup:',e);}}
+
+// MY SPACE 2.2 — account settings and navigation.
+function updateNavigation(){
+  $$('.nav, .ms-bottom-nav [data-page]').forEach(b=>{const active=b.dataset.page===page;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
+}
+const SETTINGS_TABS=[['profile','♙','Профиль'],['appearance','✧','Оформление'],['planner','▦','Планирование'],['workspace','▧','Направления'],['account','⚿','Аккаунт'],['data','⇩','Данные']];
+function settingRow(title,desc,control){return `<div class="ms-setting-row"><div><b>${title}</b><p>${desc}</p></div>${control}</div>`;}
+function settingSelect(key,options,defaultValue){return `<select class="field" aria-label="${esc(key==='density'?'Плотность интерфейса':key==='defaultPlannerView'?'Вид планера':key==='startPage'?'Стартовая страница':'Валюта') }" data-ms-pref="${key}">${options.map(([k,label])=>`<option value="${k}" ${(db.settings[key]||defaultValue)===k?'selected':''}>${label}</option>`).join('')}</select>`;}
+function settingsPage(){
+ const legacy=document.createElement('template');legacy.innerHTML=legacySettingsPage();
+ const panels=Array.from(legacy.content.querySelectorAll('[data-setting-panel]')).map(el=>el.outerHTML).join('');
+ const profile= `<div class="card" data-setting-panel="profile"><div class="card-head"><h3>Личный профиль</h3></div>${settingRow('Имя, аватар и обложка','Оформи профиль и добавь информацию о себе.','<button class="btn" data-go="profile">Открыть профиль →</button>')}${settingRow('Приватность и достижения','Выбери, виден ли профиль сообществу и показывать ли счётчики достижений.','<button class="btn btn-light" data-go="profile">Настроить →</button>')}<div class="notice">Задачи, личные заметки, финансы и содержимое целей не публикуются. Лента разделена по указанному при создании профиля сообществу.</div></div>`;
+ const appearance=`<div class="card" data-setting-panel="appearance"><div class="card-head"><h3>Интерфейс</h3></div>${settingRow('Плотность','Компактный вид показывает больше записей.',settingSelect('density',[['comfortable','Удобная'],['compact','Компактная']],'comfortable'))}</div>`;
+ const planning=`<div class="card" data-setting-panel="planner"><div class="card-head"><h3>Мои предпочтения</h3></div>${settingRow('Стартовая страница','Какой раздел открывать при входе.',settingSelect('startPage',[['home','Главная'],['planner','Планы'],['goals','Цели'],['feed','Лента'],['profile','Профиль']],'home'))}${settingRow('Вид планера','Список или неделя при следующем входе.',settingSelect('defaultPlannerView',[['week','Неделя'],['list','Список']],'week'))}${settingRow('Основная валюта','Для финансовой аналитики.',settingSelect('displayCurrency',[['USD','USD · Доллар'],['RUB','RUB · Рубль'],['VND','VND · Донг']],'USD'))}</div>`;
+ const data=`<div class="card" data-setting-panel="data"><div class="card-head"><h3>Мои данные</h3></div>${settingRow('Резервная копия','Скачать личный планер в JSON. Файл содержит приватные записи — храни его безопасно.','<button class="btn" data-ms22="export">Скачать данные</button>')}${settingRow('Архив','Выполненные задачи.','<button class="btn btn-light" data-go="archive">Открыть</button>')}${settingRow('Корзина','Удалённые записи и восстановление.','<button class="btn btn-light" data-go="trash">Открыть</button>')}<div class="notice">Резервная копия включает данные планера. Публикации и профиль экспортируются отдельной кнопкой ниже, если они доступны.</div>${settingRow('Социальные данные','Скачать свой профиль и собственные публикации.','<button class="btn btn-light" data-ms22="export-social">Скачать</button>')}<p id="ms-data-message" role="status" class="ms-muted"></p></div><div class="card" data-setting-panel="data"><h3 class="ms-account-danger">Удаление аккаунта</h3><p>Удаляет аккаунт, облачные записи планера, профиль и публикации без восстановления. Сначала скачай резервную копию.</p><button class="btn btn-light ms-account-danger" data-ms22="delete-account">Удалить аккаунт</button></div>`;
+ const content=document.createElement('template');content.innerHTML=profile+panels+appearance+planning+data;content.content.querySelectorAll('[data-setting-panel]').forEach(el=>el.hidden=el.dataset.settingPanel!==settingsTab);
+ return pageHeader('PERSONAL SETTINGS','Настройки','Управляй своим профилем, планером и аккаунтом.')+`<div class="ms-settings-layout"><nav class="card ms-settings-nav" aria-label="Категории настроек">${SETTINGS_TABS.map(([key,ico,label])=>`<button type="button" data-ms22="settings-tab" data-tab="${key}" class="${settingsTab===key?'selected':''}" aria-pressed="${settingsTab===key}"><span class="ms-set-icon">${ico}</span>${label}</button>`).join('')}</nav><div class="ms-setting-content">${content.innerHTML}</div></div>`;
+}
+function downloadJSON(data,name){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download=name;document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function accountChange(kind){
+ const email=kind==='email',uid=currentUser?.id;
+ openModal(email?'Изменить email':'Изменить пароль',`<form id="ms-account-form"><label class="field-label" for="ms-account-value">${email?'Новый email':'Новый пароль (минимум 8 символов)'}</label><input id="ms-account-value" class="field" type="${email?'email':'password'}" autocomplete="${email?'email':'new-password'}" ${email?'':'minlength="8"'} required>${email?'<p class="ms-muted">Для смены адреса может понадобиться подтверждение по старой и новой почте.</p>':'<label class="field-label" for="ms-account-confirm" style="margin-top:12px">Повтори пароль</label><input id="ms-account-confirm" class="field" type="password" autocomplete="new-password" minlength="8" required>'}<button type="submit" class="btn" style="margin-top:15px">Сохранить</button><p id="ms-account-msg" role="status" class="ms-muted"></p></form>`);
+ const form=$('#ms-account-form');form.onsubmit=async e=>{e.preventDefault();const input=form.querySelector('#ms-account-value'),value=email?input.value.trim():input.value,msg=form.querySelector('#ms-account-msg'),btn=form.querySelector('button');if(!email&&value!==form.querySelector('#ms-account-confirm').value){msg.textContent='Пароли не совпадают.';return;}btn.disabled=true;try{const {data,error}=await supabaseClient.auth.updateUser(email?{email:value}:{password:value},email?{emailRedirectTo:location.origin+location.pathname}:{});if(error)throw error;if(uid!==currentUser?.id)return;if(data?.user)currentUser=data.user;msg.textContent=email?'Запрос принят. Проверь почту для подтверждения нового адреса.':'Пароль изменён.';form.querySelectorAll('input').forEach(x=>x.value='');}catch(err){msg.textContent=err.message||'Не удалось сохранить изменение.';}finally{btn.disabled=false;}};
+}
+async function exportSocial(){const uid=currentUser?.id,msg=$('#ms-data-message');if(!uid||!msg)return;msg.textContent='Загружаем данные…';try{const profile=await supabaseClient.from('ms_profiles').select('*').eq('id',uid).maybeSingle();if(profile.error)throw profile.error;const posts=[];for(let i=0;;i+=100){const r=await supabaseClient.from('ms_posts').select('*').eq('author_id',uid).order('created_at',{ascending:false}).order('id',{ascending:false}).range(i,i+99);if(r.error)throw r.error;posts.push(...(r.data||[]));if((r.data||[]).length<100)break;}if(currentUser?.id!==uid)return;downloadJSON({profile:profile.data,posts},'my-space-social-'+localDate()+'.json');msg.textContent='Файл подготовлен.';}catch(e){msg.textContent='Не удалось получить данные: '+(e.message||'Ошибка сети');}}
+function deleteAccountModal(){const uid=currentUser?.id;openModal('Удалить аккаунт навсегда',`<form id="ms-delete-form"><p>Все личные записи, профиль и публикации будут удалены. Это действие нельзя отменить.</p><label class="field-label" for="ms-delete-password">Текущий пароль</label><input class="field" id="ms-delete-password" type="password" autocomplete="current-password" required><label class="field-label" for="ms-delete-confirm" style="margin-top:12px">Введи УДАЛИТЬ для подтверждения</label><input class="field" id="ms-delete-confirm" autocomplete="off" required><button class="btn btn-light ms-account-danger" type="submit" style="margin-top:15px">Удалить навсегда</button><p class="ms-muted" id="ms-delete-msg" role="status"></p></form>`);const form=$('#ms-delete-form');form.onsubmit=async e=>{e.preventDefault();const msg=form.querySelector('#ms-delete-msg'),btn=form.querySelector('button');if(form.querySelector('#ms-delete-confirm').value!=='УДАЛИТЬ'){msg.textContent='Введи слово УДАЛИТЬ.';return;}btn.disabled=true;try{const auth=await supabaseClient.auth.signInWithPassword({email:currentUser.email,password:form.querySelector('#ms-delete-password').value});if(auth.error)throw auth.error;if(auth.data.user?.id!==uid||currentUser?.id!==uid)throw Error('Аккаунт изменился.');if(saveTimeout){clearTimeout(saveTimeout);saveTimeout=null;}workspaceReady=false;const {error}=await supabaseClient.rpc('ms_delete_my_account');if(error){workspaceReady=true;throw error;}await supabaseClient.auth.signOut({scope:'local'});currentUser=null;db=JSON.parse(JSON.stringify(defaultDB));resetSocial();closeModal();$('#content').innerHTML='';$('#auth-screen').style.display='flex';document.body.classList.remove('ms-signed-in');$('#auth-password').value='';$('#auth-info').textContent='Аккаунт удалён.';}catch(e){if(currentUser?.id===uid)workspaceReady=true;msg.textContent='Не удалось удалить: '+(e.message||'Ошибка сети');btn.disabled=false;}};}
+document.addEventListener('click',async e=>{if(!workspaceReady)return;const b=e.target.closest('[data-ms22]');if(!b)return;switch(b.dataset.ms22){case 'settings-tab':settingsTab=b.dataset.tab;render();break;case 'email':accountChange('email');break;case 'password':accountChange('password');break;case 'logout-all':if(confirm('Выйти из аккаунта на всех устройствах?')){await handleLogout();}break;case 'export':downloadJSON({version:2.2,exported_at:new Date().toISOString(),workspace:db},'my-space-'+localDate()+'.json');break;case 'export-social':await exportSocial();break;case 'delete-account':deleteAccountModal();break;}});
+document.addEventListener('change',e=>{if(!workspaceReady)return;const el=e.target.closest('[data-ms-pref]');if(!el)return;const key=el.dataset.msPref;db.settings[key]=el.value;if(key==='defaultPlannerView')plannerView=el.value;save();if(key==='density')applyPreferences();render();});
+
 // Инициализация при загрузке страницы
 $('#auth-register').onclick=()=>registerAccount();
+$('#ms-cancel-register').onclick=()=>{$('#ms-registration').hidden=true;$('#auth-register').hidden=false;$('#auth-register').textContent='Регистрация';$('#auth-form button[type=submit]').textContent='Войти в пространство';$('#auth-info').textContent='';$('#auth-error').style.display='none';};
 $('#auth-reset').onclick=()=>sendPasswordReset($('#auth-email').value.trim(),$('#auth-info'));
 supabaseClient.auth.onAuthStateChange((event)=>{
  if(event==='PASSWORD_RECOVERY') setTimeout(async()=>{
